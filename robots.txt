@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rredacciondigital-svg.github.io/empresa-al-dia/sitemap.xml
